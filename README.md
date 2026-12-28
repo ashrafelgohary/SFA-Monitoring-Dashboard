@@ -64,21 +64,9 @@ Provides:
 
 ---
 
-## Device Inventory Dashboard
-
-![Inventory Dashboard](screenshots/inventory-dashboard.png)
-
-Provides:
-- Store Inventory
-- Device Status
-- MAC Address Tracking
-- IP Address Management
-
----
-
 ## Footfall Analytics Dashboard
 
-![Footfall Dashboard](screenshots/footfall-dashboard.png)
+![Footfall Dashboard](screenshots/store-footfall-dashboard.png)
 
 Provides:
 - Live Footfall
@@ -86,6 +74,17 @@ Provides:
 - Daily Performance Metrics
 - Retail Analytics
 ---
+
+## LAST 24 HOURS — UP / DOWN
+
+![Inventory Dashboard](screenshots/last-24-hours.png)
+
+Provides:
+- Device Status
+- IP Address Management
+
+---
+
 # 🏗️ Solution Architecture
 
 ```text
